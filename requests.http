@@ -27,10 +27,10 @@ POST http://localhost:8080/api/v1/cliente-service/clientes
 Content-Type: application/json
 
 {
-  "nombre": "Donald",
-  "apellido": "Knuth",
-  "email": "knuth@stanford.edu",
-  "foto": "knuth.jpg",
+  "nombre": "James",
+  "apellido": "Gosling",
+  "email": "james@java.com",
+  "foto": "james.jpg",
   "region": { "id": 3 }
 }
 
@@ -72,4 +72,3 @@ Content-Type: application/json
 
 ### Verificar que ya no existe (debe dar 404)
 GET http://localhost:8080/api/v1/cliente-service/clientes/1
-
